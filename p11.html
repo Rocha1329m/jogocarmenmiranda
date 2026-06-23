@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Resultado — Jogo das Perguntas Museu Carmen Miranda</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card resultado-final">
+  <h1 class="titulo">Fim do Jogo!</h1>
+  <p class="subtitulo">Museu Carmen Miranda</p>
+
+  <p class="pontuacao" id="valor-pontuacao">0<span>/10</span></p>
+  <p class="mensagem-final" id="mensagem-final">A calcular o teu resultado...</p>
+
+  <button class="botao-reiniciar" onclick="reiniciarJogo()">Jogar novamente</button>
+</div>
+
+<script src="script.js"></script>
+<script>
+  mostrarResultadoFinal(10);
+</script>
+</body>
+</html>

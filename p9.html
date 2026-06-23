@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Jogo das Perguntas — Museu Carmen Miranda</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <h1 class="titulo">Jogo das Perguntas</h1>
+  <p class="subtitulo">Museu Carmen Miranda</p>
+
+  <div class="barra-progresso">
+    <span class="preenchida"></span><span class="preenchida"></span><span class="preenchida"></span><span class="preenchida"></span><span class="preenchida"></span>
+    <span class="preenchida"></span><span class="preenchida"></span><span class="preenchida"></span><span class="preenchida"></span><span></span>
+  </div>
+
+  <p class="numero-pergunta">Pergunta 9</p>
+  <p class="pergunta">Porque continua Carmen Miranda a ser estudada e homenageada atualmente?</p>
+
+  <div class="opcoes">
+    <button class="opcao" data-correta="true">Pelo seu papel como ícone cultural e símbolo do Brasil no mundo</button>
+    <button class="opcao" data-correta="false">Por ter sido a inventora da televisão a cores</button>
+    <button class="opcao" data-correta="false">Por ter ganho várias medalhas olímpicas</button>
+  </div>
+</div>
+
+<div class="overlay" id="overlay-feedback">
+  <div class="mensagem-feedback" id="caixa-feedback">
+    <span class="icone" id="icone-feedback"></span>
+    <p class="texto-resultado" id="texto-feedback"></p>
+  </div>
+</div>
+
+<div class="mensagem-qr" id="mensagem-qr">🔎 Procura o próximo código QR!</div>
+
+<script src="script.js"></script>
+<script>
+  iniciarPergunta(9, 10);
+</script>
+</body>
+</html>

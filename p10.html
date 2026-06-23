@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Jogo das Perguntas — Museu Carmen Miranda</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <h1 class="titulo">Jogo das Perguntas</h1>
+  <p class="subtitulo">Museu Carmen Miranda</p>
+
+  <div class="barra-progresso">
+    <span class="preenchida"></span><span class="preenchida"></span><span class="preenchida"></span><span class="preenchida"></span><span class="preenchida"></span>
+    <span class="preenchida"></span><span class="preenchida"></span><span class="preenchida"></span><span class="preenchida"></span><span class="preenchida"></span>
+  </div>
+
+  <p class="numero-pergunta">Pergunta 10</p>
+  <p class="pergunta">Observando os figurinos associados a Carmen Miranda, qual destes elementos se tornou um dos seus maiores símbolos?</p>
+
+  <div class="opcoes">
+    <button class="opcao" data-correta="false">Os chapéus-coco típicos ingleses</button>
+    <button class="opcao" data-correta="true">Os turbantes e adornos inspirados em frutas tropicais</button>
+    <button class="opcao" data-correta="false">As boinas militares da década de 1940</button>
+  </div>
+</div>
+
+<div class="overlay" id="overlay-feedback">
+  <div class="mensagem-feedback" id="caixa-feedback">
+    <span class="icone" id="icone-feedback"></span>
+    <p class="texto-resultado" id="texto-feedback"></p>
+  </div>
+</div>
+
+<div class="mensagem-qr" id="mensagem-qr">🔎 Procura o próximo código QR!</div>
+
+<script src="script.js"></script>
+<script>
+  iniciarPergunta(10, 10);
+</script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Jogo das Perguntas — Museu Carmen Miranda</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <h1 class="titulo">Jogo das Perguntas</h1>
+  <p class="subtitulo">Museu Carmen Miranda</p>
+
+  <div class="barra-progresso">
+    <span class="preenchida"></span><span class="preenchida"></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <p class="numero-pergunta">Pergunta 2</p>
+  <p class="pergunta">Qual destes países teve maior importância na projeção internacional da carreira de Carmen Miranda?</p>
+
+  <div class="opcoes">
+    <button class="opcao" data-correta="false">França</button>
+    <button class="opcao" data-correta="true">Estados Unidos</button>
+    <button class="opcao" data-correta="false">Japão</button>
+  </div>
+</div>
+
+<div class="overlay" id="overlay-feedback">
+  <div class="mensagem-feedback" id="caixa-feedback">
+    <span class="icone" id="icone-feedback"></span>
+    <p class="texto-resultado" id="texto-feedback"></p>
+  </div>
+</div>
+
+<div class="mensagem-qr" id="mensagem-qr">🔎 Procura o próximo código QR!</div>
+
+<script src="script.js"></script>
+<script>
+  iniciarPergunta(2, 10);
+</script>
+</body>
+</html>
